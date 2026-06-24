@@ -1,2 +1,2 @@
-# Cum-Heroes-2D
+# Heroes-2D
 Task test
